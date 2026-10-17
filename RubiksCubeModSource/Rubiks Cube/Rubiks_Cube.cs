@@ -26,7 +26,7 @@ namespace Rubiks_Cube
 
             Patch();
 
-            //Logger.LogInfo($"{MyPluginInfo.PLUGIN_GUID} v{MyPluginInfo.PLUGIN_VERSION} has loaded!");
+            Logger.LogInfo($"{MyPluginInfo.PLUGIN_GUID} v{MyPluginInfo.PLUGIN_VERSION} has loaded!");
         }
 
         internal static void Patch()
@@ -51,12 +51,8 @@ namespace Rubiks_Cube
                 Logger.LogDebug("RUBIKS CUBE BUNDLE LOADED SUCCEFULLY");
             }
 
-            Item RubiksItem = RubiksBundle.LoadAsset<Item>("Assets/RubiksCube/Rubik's Cube.asset");
+            Item RubiksItem = RubiksBundle.LoadAsset<Item>("Assets/RubiksCube/SolvableToyCube.asset");
             RotatingScrap rotatingScrap = RubiksItem.spawnPrefab.AddComponent<RotatingScrap>();
-            rotatingScrap.itemProperties = RubiksItem;
-            rotatingScrap.grabbable = true;
-            rotatingScrap.isInFactory = true;
-            rotatingScrap.grabbableToEnemies = true;
 
             int iRarity = 30;
             LethalLib.Modules.NetworkPrefabs.RegisterNetworkPrefab(RubiksItem.spawnPrefab);

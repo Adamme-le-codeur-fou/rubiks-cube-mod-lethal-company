@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 2023.2.22f1
-CRC: 1010080953
+CRC: 1682617893
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 046a6937fc6859375b9288c2005d2226
+    Hash: 6ae7586b205c2dfc7e75c0d6150f3d45
   TypeTreeHash:
     serializedVersion: 2
-    Hash: eb17ef22f4cfedc488a47b7788c65ded
+    Hash: 3df464ac6b7f1a9673a3af3529490bbf
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: fbdc39255ebb149ee514c4052cf6041f
+    Hash: 254907aa84af9274edab1e36320eb087
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -36,6 +36,8 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: c30496d6ae6d6f907456e10a94e01ec6, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: 3d0cf24d2ccc3b7eab72048d0f57c437, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 3c36d0a92cbb1f26a39169ef0eae393a, type: 3}
@@ -49,11 +51,12 @@ ClassTypes:
   Script: {instanceID: 0}
 - Class: 245
   Script: {instanceID: 0}
-SerializeReferenceClassIdentifiers: []
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: .Battery
 Assets:
-- Assets/RubiksCube/Rubik's Cube.asset
-- Assets/RubiksCube/item_icon.png
-- Assets/RubiksCube/rubiks_cube_41_90_diffuse.jpg
-- Assets/RubiksCube/RubiksCube.prefab
-- Assets/RubiksCube/rubiks_cube_mat.mat
+- Assets/RubiksCube/SolvableToyCube.asset
+- Assets/RubiksCube/rubiks_cube_model.fbx
+- Assets/RubiksCube/SolvableToyCubePrefab.prefab
+- Assets/RubiksCube/images/solvable_cube_icon.png
 Dependencies: []
