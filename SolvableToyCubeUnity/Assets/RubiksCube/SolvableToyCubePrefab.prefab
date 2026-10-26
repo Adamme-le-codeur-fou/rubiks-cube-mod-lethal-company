@@ -87,6 +87,7 @@ GameObject:
   - component: {fileID: 876121749746084925}
   - component: {fileID: 4874842164992321210}
   - component: {fileID: 2285301442898394593}
+  - component: {fileID: -2483323428289885449}
   m_Layer: 6
   m_Name: SolvableToyCubePrefab
   m_TagString: PhysicsProp
@@ -298,6 +299,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &-2483323428289885449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8376262234712752712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -696419543, guid: 304f68d4847db0c40b30dc9e3fd761e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &4570973171718180532
 PrefabInstance:
   m_ObjectHideFlags: 0

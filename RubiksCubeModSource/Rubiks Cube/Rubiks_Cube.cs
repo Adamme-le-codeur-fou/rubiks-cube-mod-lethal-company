@@ -39,20 +39,10 @@ namespace Rubiks_Cube
 
             string sAssemblyLocation = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
 
-            AssetBundle RubiksBundle = AssetBundle.LoadFromFile(Path.Combine(sAssemblyLocation, "rubikscubebundle"));
-
-            if (RubiksBundle == null)
-            {
-                Logger.LogDebug("FAILED TO LOAD RUBIKS CUBE BUNDLE");
-                return;
-            }
-            else
-            {
-                Logger.LogDebug("RUBIKS CUBE BUNDLE LOADED SUCCEFULLY");
-            }
+            AssetBundle RubiksBundle = AssetBundle.LoadFromFile(Path.Combine(sAssemblyLocation, "solvabletoycube"));
 
             Item RubiksItem = RubiksBundle.LoadAsset<Item>("Assets/RubiksCube/SolvableToyCube.asset");
-            RotatingScrap rotatingScrap = RubiksItem.spawnPrefab.AddComponent<RotatingScrap>();
+            //RubiksItem.spawnPrefab.AddComponent<SolvableCubeRotator>();
 
             int iRarity = 30;
             LethalLib.Modules.NetworkPrefabs.RegisterNetworkPrefab(RubiksItem.spawnPrefab);
