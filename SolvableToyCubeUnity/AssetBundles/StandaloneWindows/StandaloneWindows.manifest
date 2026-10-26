@@ -1,0 +1,8 @@
+ManifestFileVersion: 0
+UnityVersion: 2023.2.22f1
+CRC: 4056857952
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: solvabletoycube
+      Dependencies: {}
